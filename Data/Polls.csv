@@ -1,4 +1,5 @@
 PublYearMonth,Company,M,L,C,KD,S,V,MP,SD,FI,Uncertain,n,PublDate,collectPeriodFrom,collectPeriodTo,approxPeriod,house
+2026-dec,Novus,25.8,3.5,4.5,5.2,24.4,7.6,7.6,18.9,NA,NA,2239,2026-12-08,2026-12-01,2026-12-06,FALSE,Novus
 2026-dec,Infostat,25.9,3.2,3.6,5.4,26.0,8.6,8.4,18.0,NA,NA,1740,2026-12-03,2026-11-25,2026-12-02,FALSE,Infostat
 2026-nov,Indikator,25.3,3.7,4.8,6.2,25.4,8.7,8.0,16.7,NA,NA,1537,2026-11-25,2026-11-04,2026-11-22,FALSE,Indikator
 2026-nov,Ipsos,25,3,6,5,26,8,7,18,NA,NA,1609,2026-11-24,2026-11-10,2026-11-23,FALSE,Ipsos
